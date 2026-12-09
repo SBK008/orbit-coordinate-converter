@@ -37,7 +37,7 @@ dependencies = [
     "pyproj>=3.6,<4",
     "astropy>=6.0,<9",
     # Checks the release signature in the updater
-    "cryptography>=42,<51",
+    "cryptography>=42,<52",
 ]
 
 [project.urls]
